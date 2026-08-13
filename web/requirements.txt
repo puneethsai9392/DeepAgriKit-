@@ -1,0 +1,19 @@
+Flask
+Werkzeug
+inference-sdk
+requests
+gunicorn
+
+# If using HTML templates & static files
+Jinja2
+
+# For image handling (optional but recommended)
+Pillow
+
+# For translation
+googletrans==4.0.0rc1
+
+# MongoDB
+pymongo
+python-dotenv
+numpy==1.26.4
